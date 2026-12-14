@@ -3,71 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>1 分鐘引流短片｜商戶資料收集表</title>
+<title>1 分鐘引流短片｜商戶資料收集表｜Just Vibing Media</title>
 <meta name="description" content="填好呢份表，我哋就可以幫你度一條 1 分鐘廣東話引流短片。">
 <meta property="og:title" content="1 分鐘引流短片｜商戶資料收集表">
 <meta property="og:description" content="大約 5 分鐘填完，簡單講就得。">
-<meta name="theme-color" content="#ff3b30">
+<meta name="theme-color" content="#0d0d0c">
+<meta property="og:image" content="https://justvibingmedia.com/img/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+HK:wght@400;500;700;900&family=Archivo+Black&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="icon" type="image/png" sizes="32x32" href="https://justvibingmedia.com/img/favicon-32.png">
+<link rel="apple-touch-icon" href="https://justvibingmedia.com/img/apple-touch-icon.png">
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#141414;--soft:#5c5c5c;--red:#ff3b30;--yel:#ffd60a;--panel:#f4f4f2;--line:#dcdcd6}
+:root{color-scheme:dark;--ink:#0d0d0c;--ink-2:#1b1b19;--paper:#f3f1ea;--paper-2:#e4e1d6;--hi:#e6ff00;--mute-ink:#a9a79e;--mute:#5c5a52;--line-ink:#33332f;--line:#d3d0c4;--err:#ff4d3d;
+--f:"Noto Sans HK","PingFang HK","Microsoft JhengHei",sans-serif;--f-latin:"Archivo Black","Arial Black",sans-serif;--f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--panel);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang HK","Microsoft JhengHei",sans-serif}
-.hero{background:var(--red);color:#fff;padding:32px max(5vw,18px) 40px}
+body{background:var(--ink);color:var(--paper);font:16px/1.7 var(--f);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.nav{position:sticky;top:0;z-index:5;background:var(--ink);border-bottom:1px solid var(--line-ink)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(5vw,18px)}
+.logo{font-family:var(--f-latin);font-size:1.3rem;letter-spacing:.02em;text-decoration:none;display:flex;align-items:baseline;gap:8px}
+.logo small{font-family:var(--f-mono);font-size:.64rem;color:var(--mute-ink);letter-spacing:.1em}
+.nav .tag{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;background:var(--hi);color:var(--ink);padding:3px 8px}
+.hero{padding:clamp(36px,8vw,72px) max(5vw,18px) clamp(44px,8vw,72px)}
 .w{max-width:720px;margin:0 auto}
-.kick{margin:0 0 6px;font-weight:700;font-size:14px;opacity:.9}
-h1{font:900 clamp(28px,7vw,40px)/1.15 "Noto Sans TC",sans-serif;margin:0 0 12px}
-h1 em{font-style:normal;color:var(--yel)}
-.hero p{margin:0;font-size:16px;opacity:.95}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.pills span{background:#ffffff26;border-radius:99px;padding:4px 12px;font-size:14px;font-weight:700}
-main{padding:0 max(4vw,12px) 48px;margin-top:-18px}
-.card{background:var(--bg);border-radius:16px;padding:22px clamp(16px,4vw,28px);margin:0 auto 14px;max-width:720px;box-shadow:0 2px 0 rgba(0,0,0,.05)}
-.card h2{font:900 20px/1.3 "Noto Sans TC",sans-serif;margin:0 0 4px;display:flex;gap:10px;align-items:center}
-.card h2 b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--yel);font-size:16px;flex:none}
-.card>p.hint{margin:0 0 16px;color:var(--soft);font-size:14px}
+.eyebrow{font-family:var(--f-mono);font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute-ink);margin:0 0 14px}
+h1{font:900 clamp(2rem,8vw,3.2rem)/1.15 var(--f);letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+h1 .hi{color:var(--hi)}
+.hero p.lede{margin:0;font-size:1.06rem;color:var(--mute-ink);max-width:34em}
+.proof{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:22px;font-family:var(--f-mono);font-size:.78rem;color:var(--mute-ink);letter-spacing:.04em}
+.proof span::before{content:"■ ";color:var(--hi)}
+main{padding:0 max(4vw,12px) 48px}
+.card{background:var(--paper);color:var(--ink);border-radius:18px;padding:24px clamp(18px,4vw,30px);margin:0 auto 14px;max-width:720px}
+.card h2{font:900 1.3rem/1.3 var(--f);margin:0 0 4px;display:flex;gap:12px;align-items:center}
+.card h2 b{display:inline-grid;place-items:center;font:500 .8rem var(--f-mono);letter-spacing:.06em;background:var(--ink);color:var(--hi);padding:4px 8px;flex:none}
+.card>p.hint{margin:0 0 18px;color:var(--mute);font-size:.92rem}
 .f{display:grid;gap:16px}
 .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-label.q{display:grid;gap:5px;font-weight:700;font-size:16px}
-label.q small,.legend small{font-weight:400;color:var(--soft);font-size:13.5px;line-height:1.45}
-.req::after{content:" *";color:var(--red)}
-input[type=text],input[type=tel],input[type=number],select,textarea{font:16px "Noto Sans TC",sans-serif;padding:11px 12px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
+label.q{display:grid;gap:5px;font-weight:700;font-size:1rem}
+label.q small,.legend small{font-weight:400;color:var(--mute);font-size:.85rem;line-height:1.45}
+.req::after{content:" *";color:#c43d00}
+input[type=text],input[type=tel],input[type=number],select,textarea{font:16px var(--f);padding:11px 12px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
 textarea{min-height:88px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px #ffd60a99}
-.bad{border-color:var(--red)!important;background:#fff4f3!important}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px var(--hi)}
+.bad{border-color:var(--err)!important;background:#fff1ee!important}
 fieldset{border:0;padding:0;margin:0}
-.legend{font-weight:700;font-size:16px;margin-bottom:8px;display:grid;gap:2px}
+.legend{font-weight:700;font-size:1rem;margin-bottom:8px;display:grid;gap:2px}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.opts label{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-weight:500;cursor:pointer;min-height:48px;line-height:1.35}
-.opts label:has(input:checked){border-color:var(--ink);background:#fffbe0}
-.opts input{width:20px;height:20px;flex:none;accent-color:var(--red);margin:0}
+.opts label{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-weight:500;cursor:pointer;min-height:48px;line-height:1.35;background:#fff}
+.opts label:has(input:checked){border-color:var(--ink);background:var(--hi);font-weight:700}
+.opts input{width:20px;height:20px;flex:none;accent-color:var(--ink);margin:0}
 .opts.one{grid-template-columns:minmax(0,1fr)}
-.agree{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--soft)}
-.agree input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--red)}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;color:var(--mute)}
+.agree input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--ink)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.bar{position:sticky;bottom:0;background:linear-gradient(transparent,var(--panel) 30%);padding:18px 0 14px;max-width:720px;margin:0 auto}
-button{font:700 17px "Noto Sans TC",sans-serif;min-height:54px;padding:0 22px;border-radius:99px;border:0;background:var(--red);color:#fff;cursor:pointer;width:100%}
-button[disabled]{opacity:.6;cursor:wait}
-button.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);min-height:46px;font-size:15px;width:auto}
-.err{color:var(--red);font-weight:700;font-size:14.5px;margin:8px 4px 0;min-height:1em}
-.saved{font-size:13px;color:var(--soft);text-align:center;margin:6px 0 0}
+.bar{position:sticky;bottom:0;background:linear-gradient(transparent,var(--ink) 30%);padding:18px 0 14px;max-width:720px;margin:0 auto}
+button{font:700 1.05rem var(--f);min-height:54px;padding:0 22px;border-radius:999px;border:0;background:var(--hi);color:var(--ink);cursor:pointer;width:100%}
+button:hover{transform:translateY(-1px)}
+button:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+button[disabled]{opacity:.6;cursor:wait;transform:none}
+button.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px currentColor;min-height:46px;font-size:.95rem;width:auto}
+.err{color:var(--err);font-weight:700;font-size:.92rem;margin:8px 4px 0;min-height:1em}
+.saved{font-size:.8rem;color:var(--mute-ink);text-align:center;margin:6px 0 0;font-family:var(--f-mono)}
 .done{text-align:center;padding:40px 22px}
-.done .big{font-size:56px;line-height:1}
-.done h2{display:block;font-size:26px;margin:12px 0 6px}
-.done p{color:var(--soft);margin:0 0 16px}
-pre{white-space:pre-wrap;text-align:left;background:var(--panel);padding:14px;border-radius:12px;font:14px/1.6 "Noto Sans TC",sans-serif;max-height:260px;overflow:auto}
-footer{text-align:center;font-size:13px;color:var(--soft);padding:0 18px 30px}
-@media(max-width:560px){.g2,.opts{grid-template-columns:minmax(0,1fr)}}
+.done .big{display:inline-block;font:900 1rem var(--f-mono);letter-spacing:.14em;background:var(--ink);color:var(--hi);padding:6px 12px}
+.done h2{display:block;font-size:1.8rem;margin:14px 0 6px}
+.done h2 .mark{background:linear-gradient(transparent 58%,var(--hi) 58%,var(--hi) 92%,transparent 92%)}
+.done p{color:var(--mute);margin:0 0 16px}
+pre{white-space:pre-wrap;text-align:left;background:var(--paper-2);padding:14px;border-radius:12px;font:14px/1.6 var(--f);max-height:260px;overflow:auto}
+footer{border-top:1px solid var(--line-ink);padding:24px max(5vw,18px) 36px;font-size:.85rem;color:var(--mute-ink)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
+footer a{text-decoration:none;border-bottom:2px solid var(--hi);color:var(--paper)}
+footer .slogan{font-weight:700;color:var(--paper)}
+@media(max-width:560px){.g2,.opts{grid-template-columns:minmax(0,1fr)}.logo small{display:none}}
 </style>
 </head>
 <body>
+<nav class="nav"><div class="w"><a class="logo" href="https://justvibingmedia.com/">JVM <small>JUST VIBING MEDIA</small></a><span class="tag">BP 商會</span></div></nav>
 <header class="hero"><div class="w">
-<p class="kick">BP 商會會員專享 · 1 分鐘引流短片</p>
-<h1>同我講多少少<br>你盤生意，<em>我幫你度條片</em></h1>
-<p>大約 5 分鐘填完。唔使寫得好靚，簡單講、用口語就得；唔識答嘅可以留空，之後我哋 WhatsApp 再傾。</p>
-<div class="pills"><span>📱 手機填得</span><span>💾 會自動暫存</span><span>🔒 資料只用嚟製作短片</span></div>
+<p class="eyebrow">BP 商會會員專享 · 1 分鐘引流短片</p>
+<h1>同我講多少少你盤生意，<span class="hi">我幫你度條片</span></h1>
+<p class="lede">大約 5 分鐘填完。唔使寫得好靚，簡單講、用口語就得；唔識答嘅可以留空，之後我哋 WhatsApp 再傾。</p>
+<div class="proof"><span>手機填得</span><span>會自動暫存</span><span>資料只用嚟製作短片</span></div>
 </div></header>
 
 <main>
@@ -139,16 +157,16 @@ footer{text-align:center;font-size:13px;color:var(--soft);padding:0 18px 30px}
 </form>
 
 <section class="card done" id="done" hidden>
-<div class="big">🎉</div>
-<h2>收到，多謝你！</h2>
+<div class="big">RECEIVED</div>
+<h2><span class="mark">收到，多謝你！</span></h2>
 <p>我哋會喺 2 個工作天內 WhatsApp 你，傾劇本同拍攝時間。</p>
 <button class="ghost" type="button" id="copy">複製我填嘅內容</button>
 <pre id="sum"></pre>
 </section>
 </main>
-<footer>BP 商會 · 1 分鐘引流短片</footer>
+<footer><div class="w"><span class="slogan">客人記得一個人，多過記得一間舖</span><span><a href="https://justvibingmedia.com/">justvibingmedia.com</a> · <a href="https://www.instagram.com/justvibing_media/">@justvibing_media</a></span></div></footer>
 
-<script src="config.js"></script>
+<script src="config.js?v=2"></script>
 <script>
 {
 const C=window.FORM_CONFIG||{};
