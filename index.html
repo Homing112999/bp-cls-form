@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1 分鐘引流短片｜商戶資料收集表</title>
+<meta name="description" content="填好呢份表，我哋就可以幫你度一條 1 分鐘廣東話引流短片。">
+<meta property="og:title" content="1 分鐘引流短片｜商戶資料收集表">
+<meta property="og:description" content="大約 5 分鐘填完，簡單講就得。">
+<meta name="theme-color" content="#ff3b30">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#141414;--soft:#5c5c5c;--red:#ff3b30;--yel:#ffd60a;--panel:#f4f4f2;--line:#dcdcd6}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--panel);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang HK","Microsoft JhengHei",sans-serif}
+.hero{background:var(--red);color:#fff;padding:32px max(5vw,18px) 40px}
+.w{max-width:720px;margin:0 auto}
+.kick{margin:0 0 6px;font-weight:700;font-size:14px;opacity:.9}
+h1{font:900 clamp(28px,7vw,40px)/1.15 "Noto Sans TC",sans-serif;margin:0 0 12px}
+h1 em{font-style:normal;color:var(--yel)}
+.hero p{margin:0;font-size:16px;opacity:.95}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pills span{background:#ffffff26;border-radius:99px;padding:4px 12px;font-size:14px;font-weight:700}
+main{padding:0 max(4vw,12px) 48px;margin-top:-18px}
+.card{background:var(--bg);border-radius:16px;padding:22px clamp(16px,4vw,28px);margin:0 auto 14px;max-width:720px;box-shadow:0 2px 0 rgba(0,0,0,.05)}
+.card h2{font:900 20px/1.3 "Noto Sans TC",sans-serif;margin:0 0 4px;display:flex;gap:10px;align-items:center}
+.card h2 b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--yel);font-size:16px;flex:none}
+.card>p.hint{margin:0 0 16px;color:var(--soft);font-size:14px}
+.f{display:grid;gap:16px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label.q{display:grid;gap:5px;font-weight:700;font-size:16px}
+label.q small,.legend small{font-weight:400;color:var(--soft);font-size:13.5px;line-height:1.45}
+.req::after{content:" *";color:var(--red)}
+input[type=text],input[type=tel],input[type=number],select,textarea{font:16px "Noto Sans TC",sans-serif;padding:11px 12px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:88px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px #ffd60a99}
+.bad{border-color:var(--red)!important;background:#fff4f3!important}
+fieldset{border:0;padding:0;margin:0}
+.legend{font-weight:700;font-size:16px;margin-bottom:8px;display:grid;gap:2px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.opts label{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-weight:500;cursor:pointer;min-height:48px;line-height:1.35}
+.opts label:has(input:checked){border-color:var(--ink);background:#fffbe0}
+.opts input{width:20px;height:20px;flex:none;accent-color:var(--red);margin:0}
+.opts.one{grid-template-columns:minmax(0,1fr)}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--soft)}
+.agree input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--red)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.bar{position:sticky;bottom:0;background:linear-gradient(transparent,var(--panel) 30%);padding:18px 0 14px;max-width:720px;margin:0 auto}
+button{font:700 17px "Noto Sans TC",sans-serif;min-height:54px;padding:0 22px;border-radius:99px;border:0;background:var(--red);color:#fff;cursor:pointer;width:100%}
+button[disabled]{opacity:.6;cursor:wait}
+button.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);min-height:46px;font-size:15px;width:auto}
+.err{color:var(--red);font-weight:700;font-size:14.5px;margin:8px 4px 0;min-height:1em}
+.saved{font-size:13px;color:var(--soft);text-align:center;margin:6px 0 0}
+.done{text-align:center;padding:40px 22px}
+.done .big{font-size:56px;line-height:1}
+.done h2{display:block;font-size:26px;margin:12px 0 6px}
+.done p{color:var(--soft);margin:0 0 16px}
+pre{white-space:pre-wrap;text-align:left;background:var(--panel);padding:14px;border-radius:12px;font:14px/1.6 "Noto Sans TC",sans-serif;max-height:260px;overflow:auto}
+footer{text-align:center;font-size:13px;color:var(--soft);padding:0 18px 30px}
+@media(max-width:560px){.g2,.opts{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+<p class="kick">BP 商會會員專享 · 1 分鐘引流短片</p>
+<h1>同我講多少少<br>你盤生意，<em>我幫你度條片</em></h1>
+<p>大約 5 分鐘填完。唔使寫得好靚，簡單講、用口語就得；唔識答嘅可以留空，之後我哋 WhatsApp 再傾。</p>
+<div class="pills"><span>📱 手機填得</span><span>💾 會自動暫存</span><span>🔒 資料只用嚟製作短片</span></div>
+</div></header>
+
+<main>
+<form id="f" novalidate>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+<section class="card"><h2><b>1</b>你係邊位</h2><p class="hint">方便我哋聯絡你同埋喺片入面點樣介紹你。</p>
+<div class="f">
+<div class="g2">
+<label class="q"><span class="req">店名 / 品牌名</span><input type="text" name="shop" required></label>
+<label class="q">IG / Facebook 帳號<small>例：@yourshop</small><input type="text" name="ig"></label>
+</div>
+<div class="g2">
+<label class="q"><span class="req">聯絡人稱呼</span><input type="text" name="contact" required autocomplete="name"></label>
+<label class="q"><span class="req">WhatsApp 電話</span><input type="tel" name="phone" required inputmode="tel" autocomplete="tel" placeholder="例：9123 4567"></label>
+</div>
+<div class="g2">
+<label class="q"><span class="req">行業</span><select name="industry" required><option value="">請揀</option></select></label>
+<label class="q">入行 / 開業幾多年<input type="number" name="years" inputmode="numeric" min="0" max="80"></label>
+</div>
+<label class="q">喺片入面想點稱呼你<small>例：陳師傅、Karmen、晶晶姐</small><input type="text" name="boss"></label>
+</div></section>
+
+<section class="card"><h2><b>2</b>你做乜、客人點解要搵你</h2><p class="hint">呢部分係條片嘅骨幹，講得越具體越好。</p>
+<div class="f">
+<label class="q"><span class="req">一句講你做乜</span><small>例：專幫皮膚薄、怕痛嘅客人清黑頭</small><input type="text" name="what" required></label>
+<label class="q"><span class="req">客人最大嘅煩惱 / 最常問你嘅問題</span><small>例：黑頭點清都清唔走，撕鼻貼過幾日又返晒嚟</small><textarea name="pain" required></textarea></label>
+<fieldset><div class="legend">你同行家最唔同嘅 3 樣嘢<small>可以係做法、用料、服務、價錢透明……</small></div>
+<div class="f">
+<input type="text" name="usp1" placeholder="① 例：一粒一粒睇清楚先處理">
+<input type="text" name="usp2" placeholder="② 例：唔用果酸、唔用儀器">
+<input type="text" name="usp3" placeholder="③ 例：清完護膚品吸收得好啲">
+</div></fieldset>
+<label class="q">有咩令客人信你？<small>年資、證書、得獎、客人數目、熟客故事</small><textarea name="proof"></textarea></label>
+<label class="q">一句「其實……」行內真相<small>大部分人以為係咁，但其實唔係。例：黑頭清唔走唔係你唔夠勤力，而係你只係清咗表面</small><textarea name="myth"></textarea></label>
+</div></section>
+
+<section class="card"><h2><b>3</b>想點樣吸客</h2><p class="hint">片尾會請觀眾留言一個關鍵字嚟拎優惠，所以優惠要真、最好有名額或期限。</p>
+<div class="f">
+<label class="q">想送咩優惠<small>例：首 20 位體驗價 $XXX、12 月內留言送 XX</small><input type="text" name="offer"></label>
+<label class="q">留言關鍵字（可以留空，我哋幫你諗）<small>2–4 個字，易打，例：「零感」「睇樓」</small><input type="text" name="keyword"></label>
+<label class="q">有冇唔講得 / 唔想講嘅字眼<small>例：醫療效果、保證、價錢</small><input type="text" name="banned"></label>
+</div></section>
+
+<section class="card"><h2><b>4</b>拍攝安排</h2><p class="hint">冇素材都唔緊要，我哋有後備方法。</p>
+<div class="f">
+<fieldset><div class="legend"><span class="req">你肯唔肯出鏡？</span></div>
+<div class="opts one" id="cam">
+<label><input type="radio" name="camera" value="肯對鏡頭講" required>🎥 肯對住鏡頭講兩三句</label>
+<label><input type="radio" name="camera" value="只拍手 / 側面 / 背影">✋ 只拍手、側面或者背影</label>
+<label><input type="radio" name="camera" value="完全唔出鏡">🙈 完全唔出鏡</label>
+</div></fieldset>
+<fieldset><div class="legend">手頭有咩素材？<small>可以揀多項</small></div>
+<div class="opts" id="have"></div></fieldset>
+<label class="q">方便拍攝 / 傾劇本嘅時間<small>例：平日下晝 2–5 點、星期日休息</small><input type="text" name="time"></label>
+<label class="q">店舖地區<small>例：屯門、北角</small><input type="text" name="area"></label>
+<label class="q">仲有咩想講？<textarea name="notes"></textarea></label>
+</div></section>
+
+<section class="card">
+<label class="agree"><input type="checkbox" name="agree" value="同意" required><span>我同意以上資料只會用嚟聯絡我同製作宣傳短片，唔會轉交第三方。我可以隨時要求查閱或刪除。</span></label>
+</section>
+
+<div class="bar">
+<button type="submit" id="go">提交資料</button>
+<p class="err" id="err" role="alert"></p>
+<p class="saved" id="saved"></p>
+</div>
+</form>
+
+<section class="card done" id="done" hidden>
+<div class="big">🎉</div>
+<h2>收到，多謝你！</h2>
+<p>我哋會喺 2 個工作天內 WhatsApp 你，傾劇本同拍攝時間。</p>
+<button class="ghost" type="button" id="copy">複製我填嘅內容</button>
+<pre id="sum"></pre>
+</section>
+</main>
+<footer>BP 商會 · 1 分鐘引流短片</footer>
+
+<script src="config.js"></script>
+<script>
+{
+const C=window.FORM_CONFIG||{};
+const f=document.getElementById('f'),$=id=>document.getElementById(id);
+const IND=['美容 / 護膚','餐飲','零售 / 精品','裝修 / 家居','補習 / 教育','健身 / 運動','寵物','保險 / 理財','診所 / 保健','專業服務（會計、律師、地產）','其他'];
+f.industry.insertAdjacentHTML('beforeend',IND.map(x=>`<option>${x}</option>`).join(''));
+const HAVE=['店舖環境片','產品 / 作品近鏡','服務 / 製作過程片','客人肯出鏡','前後對比相','客人好評截圖','舊片 / 舊相','證書 / 獎項','乜都冇'];
+$('have').innerHTML=HAVE.map(x=>`<label><input type="checkbox" name="have" value="${x}">${x}</label>`).join('');
+
+const LABELS={shop:'店名',ig:'IG/FB',contact:'聯絡人',phone:'WhatsApp',industry:'行業',years:'年資',boss:'片中稱呼',what:'做乜',pain:'客人煩惱',usp1:'賣點1',usp2:'賣點2',usp3:'賣點3',proof:'信任證明',myth:'行內真相',offer:'優惠',keyword:'留言關鍵字',banned:'禁忌字眼',camera:'出鏡',have:'素材',time:'方便時間',area:'地區',notes:'備註'};
+const KEY='bpcls-form-v1';
+function data(){
+  const d={};
+  for(const k of Object.keys(LABELS)){
+    if(k==='have'){d.have=[...f.querySelectorAll('input[name=have]:checked')].map(i=>i.value).join('、');continue}
+    if(k==='camera'){d.camera=(f.querySelector('input[name=camera]:checked')||{}).value||'';continue}
+    d[k]=(f.elements[k].value||'').trim();
+  }
+  return d;
+}
+function summary(d){return Object.keys(LABELS).filter(k=>d[k]).map(k=>`${LABELS[k]}：${d[k]}`).join('\n')}
+
+// draft autosave
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s){for(const[k,v]of Object.entries(s)){
+  if(k==='have'){v.split('、').forEach(x=>{const i=f.querySelector(`input[name=have][value="${CSS.escape(x)}"]`);if(i)i.checked=true});continue}
+  if(k==='camera'){const i=f.querySelector(`input[name=camera][value="${CSS.escape(v)}"]`);if(i)i.checked=true;continue}
+  if(f.elements[k])f.elements[k].value=v}
+  $('saved').textContent='已載入你上次未提交嘅內容'}}catch(e){}
+let t;f.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(()=>{try{localStorage.setItem(KEY,JSON.stringify(data()));$('saved').textContent='已自動暫存喺呢部手機'}catch(e){}},400)});
+f.addEventListener('input',e=>e.target.classList.remove('bad'));
+
+f.addEventListener('submit',async e=>{
+  e.preventDefault();$('err').textContent='';
+  const req=[...f.querySelectorAll('[required]')];let first=null;
+  for(const el of req){
+    let ok;
+    if(el.type==='radio')ok=!!f.querySelector(`input[name=${el.name}]:checked`);
+    else if(el.type==='checkbox')ok=el.checked;
+    else ok=el.value.trim()!=='';
+    const box=el.type==='radio'?$('cam'):el;
+    box.classList.toggle('bad',!ok);if(!ok&&!first)first=box;
+  }
+  if(first){$('err').textContent='有 * 號嘅項目要填，同埋要剔同意先可以提交。';first.scrollIntoView({behavior:'smooth',block:'center'});return}
+  if(f.website.value){showDone({});return} // bot
+  const d=data();
+  if(!C.endpoint){$('err').textContent='表格未設定好提交位置，請複製內容直接 WhatsApp 畀我哋。';showDone(d);return}
+  const b=$('go');b.disabled=true;b.textContent='提交緊…';
+  try{
+    const body=new URLSearchParams({...d,submittedAt:new Date().toISOString(),ua:navigator.userAgent.slice(0,120)});
+    await fetch(C.endpoint,{method:'POST',mode:'no-cors',body});
+    try{localStorage.removeItem(KEY)}catch(e){}
+    showDone(d);
+  }catch(err){
+    $('err').textContent='網絡有問題，提交唔到。請檢查網絡再試，或者撳下面複製內容 WhatsApp 畀我哋。';
+    b.disabled=false;b.textContent='再試一次';
+  }
+});
+function showDone(d){
+  f.hidden=true;$('done').hidden=false;$('sum').textContent=summary(d);
+  window.scrollTo({top:$('done').offsetTop-20,behavior:'smooth'});
+}
+$('copy').onclick=async()=>{const b=$('copy');try{await navigator.clipboard.writeText($('sum').textContent);b.textContent='已複製'}catch(e){b.textContent='請長按下面文字複製'}};
+}
+</script>
+</body>
+</html>
